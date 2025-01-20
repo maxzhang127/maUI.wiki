@@ -1,0 +1,1 @@
+使用webcomponent的封装技术，将js，css，html统一进行封装
